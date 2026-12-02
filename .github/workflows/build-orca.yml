@@ -19,7 +19,7 @@ jobs:
       - name: Setup Cachix
         uses: cachix/cachix-action@v15
         with:
-          name: YOUR_CACHE_NAME # <-- Replace with your Cachix name
+          name: orca-cache
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
 
       - name: Update flake to latest master & build
